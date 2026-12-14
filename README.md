@@ -141,6 +141,10 @@ To publish artifacts locally bump version in `build.sbt` and run in sbt REPL:
 ```
 publishAllLocal
 ```
+
+For a tagged release, see `.teamcity/TagReleaseWorkflow.md` in the
+[TeamCity configuration repository](https://git.jetbrains.team/scl/tc-config-tools)
+(internal access required).
    
 ## Compatibility
 
