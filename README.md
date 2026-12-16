@@ -136,13 +136,10 @@ This is a known issue, see [correctly handle cross-projects
 - Testing against specific version of sbt, for example, 0.13.7: `^^ 0.13.7 test`
 - Selected tests can be run with `testOnly` command, e.g. `^ testOnly -- -ex "project name"`
 
-To publish artifacts locally bump version in `build.sbt` and run in sbt REPL:
+Run `publishLocal` in the sbt shell to publish artifacts to your local Ivy repository.
 
-```
-publishAllLocal
-```
-
-For a tagged release, see `.teamcity/TagReleaseWorkflow.md` in the
+The Git tag determines the version published to Maven Central. For the release
+steps, see `.teamcity/TagReleaseWorkflow.md` in the
 [TeamCity configuration repository](https://git.jetbrains.team/scl/tc-config-tools)
 (internal access required).
    
